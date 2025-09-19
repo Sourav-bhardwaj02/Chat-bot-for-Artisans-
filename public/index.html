@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Marketplace - Scale Your Craft Business</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div id="app" class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="header-icon">
+                        <i data-lucide="store"></i>
+                    </div>
+                    <div class="header-text">
+                        <h1 id="header-title">Artisan Business Assistant</h1>
+                        <p id="header-subtitle">Helping you scale your craft business</p>
+                    </div>
+                </div>
+                <button id="language-toggle" class="language-btn">
+                    <i data-lucide="globe"></i>
+                    <span id="language-text">हिंदी में बदलें</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-labels">
+                <span id="progress-start">Getting Started</span>
+                <span id="progress-middle">Business Setup</span>
+                <span id="progress-end">Recommendations</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill" style="width: 20%"></div>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div id="chat-messages" class="chat-messages">
+            <!-- Messages will be dynamically added here -->
+        </div>
+
+        <!-- Typing Indicator -->
+        <div id="typing-indicator" class="typing-indicator hidden">
+            <div class="typing-content">
+                <div class="avatar bot-avatar">
+                    <i data-lucide="bot"></i>
+                </div>
+                <div class="typing-bubble">
+                    <span id="typing-text">AI is typing...</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-container">
+            <div class="input-row">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="message-input" 
+                        placeholder="Tell me about your craft and business goals..."
+                        rows="1"></textarea>
+                </div>
+                <button id="send-button" class="send-btn">
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+            
+            <!-- Quick Action Buttons -->
+            <div class="quick-actions">
+                <button class="quick-btn" data-message="I need help with marketing my products">
+                    📢 <span class="quick-text">Marketing Help</span>
+                </button>
+                <button class="quick-btn" data-message="How do I price my handmade items?">
+                    💰 <span class="quick-text">Pricing Guide</span>
+                </button>
+                <button class="quick-btn" data-message="I want to start selling online">
+                    🛒 <span class="quick-text">Start Selling</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/chat.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

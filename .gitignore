@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+data/users.json
+data/training.json
+logs
+*.log
+.DS_Store
+.vscode/settings.json
